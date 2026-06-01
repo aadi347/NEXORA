@@ -113,6 +113,10 @@ You can customize NEXORA's behavior by editing the `config/settings.py` file:
 └── uploads/                   # Storage folder for files to upload during tests
 ```
 
+## Contributing
+
+Contributions are welcome! If you have suggestions for improvements, new features, or bug fixes, feel free to open an issue or submit a pull request to help make NEXORA even better.
+
 ---
 
 *Made with love to save hours of manual form testing.*
