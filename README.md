@@ -1,4 +1,9 @@
 # NEXORA
+
+<p align="center">
+  <img src="logo.png" alt="NEXORA Logo" width="250"/>
+</p>
+
 ### *The Intelligent, Hands-Free Input Autofill & Web Test Runner*
 
 **NEXORA** is a smart, automated tool designed to eliminate the tedious chore of filling out web forms and input fields during testing. Whether you are debugging a complex multi-step signup process, validating dynamic forms, or QA-testing custom components, NEXORA does it all for you automatically.
